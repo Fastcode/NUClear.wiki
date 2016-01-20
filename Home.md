@@ -1,1 +1,7 @@
-Welcome to the NUClear wiki!
+Getting Started
+
+Tutorials
+
+DSL Words
+
+Startup Process
