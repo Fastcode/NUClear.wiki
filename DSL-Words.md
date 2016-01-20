@@ -1,20 +1,20 @@
 # Data Keywords
-Trigger
-With
+ * Trigger
+ * With
 
 # Modifier Keywords
-Optional
-Last
+ * Optional
+ * Last
 
 # Threading Keywords
-Sync
-Single
-Buffer
-Priority
+ * Sync
+ * Single
+ * Buffer
+ * Priority
 
 # Timing Keywords
-Always
-Every
+ * Always
+ * Every
 
 # Event Keywords
 Startup
